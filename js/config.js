@@ -7,9 +7,9 @@ export const CONFIG = {
     colors: {
         bg: 0x050d1a,            // 深邃午夜蓝
         fog: 0x050d1a,
-        champagneGold: 0xffd966,
-        deepGreen: 0x03180a,
-        accentRed: 0x990000,
+        champagneGold: 0x9fdcff,
+        deepGreen: 0x06283d,
+        accentRed: 0x2e7fd9,
     },
 
     /**

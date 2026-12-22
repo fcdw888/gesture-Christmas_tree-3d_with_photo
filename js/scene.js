@@ -64,7 +64,7 @@ function setupLights() {
     innerLight.position.set(0, 5, 0);
     mainGroup.add(innerLight);
 
-    const spotGold = new THREE.SpotLight(0xffcc66, 1200);
+    const spotGold = new THREE.SpotLight(0x7fd0ff, 1200);
     spotGold.position.set(30, 40, 40);
     spotGold.angle = 0.5;
     spotGold.penumbra = 0.5;
